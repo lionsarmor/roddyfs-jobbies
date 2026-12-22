@@ -62,7 +62,7 @@
     openTracker(data.records);switchPart('history');openBid();
   }
   async function starter(items){
-    const contacts=(await directory).filter(x=>!['purchase','quest','state','rshs','kem','sweet','1gc','telaid','fiber4u','sky','dice','tek','freelancer','jobicy','roaddog','clearance','afl','leidos','wwr'].includes(x.id));
+    const contacts=(await directory).filter(x=>x.partner);
     return {format:'Jobbies-1',records:items,partners:contacts.map(c=>({name:c.name,category:c.group,url:c.links[0][1],services:c.about,stage:'Prospect'})),
       bids:items.filter(r=>r.category==='RoddyFS contracts').map(r=>({stage:'Lead',company:r.company,name:r.role,scope:r.notes,url:r.posting,contact:r.email})),files:[],answers:[]};
   }
@@ -71,6 +71,7 @@
       get('lock-copy').textContent='Open Jobbies over HTTPS to use private records.';
       get('unlock-form').hidden=get('setup').hidden=true;return;
     }
+    if(new URLSearchParams(location.search).get('setup')==='1'&&!localVault)get('setup').open=true;
     if(localVault){
       get('lock-copy').textContent='Unlock the encrypted workspace saved in this browser.';
       get('setup').querySelector('summary').textContent='Restore a backup';
@@ -93,6 +94,7 @@
   };
   get('restore-file').onchange=async()=>{
     const file=get('restore-file').files[0];if(!file)return;
+    get('restore-note').textContent=file.name;
     const backup=(await file.slice(0,120).text()).includes('Jobbies-encrypted-1');
     get('key-label').textContent=backup?'Backup password':'New local password (10+ characters)';
     get('new-key').minLength=backup?1:10;
@@ -110,7 +112,9 @@
       const [ctx,data]=backup?await decrypt(raw,password):[await keyFor(password,random(16)),raw];
       validate(data);
       if(localVault&&!confirm('Replace this browser’s saved workspace? Back up your changes first.')){msg.textContent='Import cancelled.';return}
-      await store(data,ctx,true);begin(data,ctx);msg.textContent='';
+      await store(data,ctx,true);
+      if(data.preferences)window.dispatchEvent(new CustomEvent('restore-preferences',{detail:data.preferences}));
+      begin(data,ctx);msg.textContent='';
       notice('Imported '+data.partners.length+' partners, '+data.bids.length+' bids and leads, '+data.answers.length+' answers and '+data.files.length+' files. Saved encrypted in this browser.');
     }catch(e){msg.textContent=e.name==='OperationError'?'Incorrect backup password.':e instanceof SyntaxError?'Choose the Jobbies private file or an exported backup.':e.message}
     finally{btn.disabled=false}
@@ -120,7 +124,9 @@
   }
   get('backup').onclick=async()=>{
     try{
-      await store(profile,session);
+      let preferences;
+      try{preferences=JSON.parse(localStorage.getItem('jobbies-filters-1'))}catch{}
+      await store({...profile,preferences},session);
       download(new Blob([JSON.stringify(localVault)],{type:'application/json'}),'Jobbies-'+new Date().toISOString().slice(0,10)+'.jobbies');
       notice('Encrypted backup downloaded. Use your workspace password to restore it.');
     }catch(e){notice(e.message)}
@@ -181,7 +187,12 @@
     const controls=node('div','','actions full');
     const save=node('button','Save','solid');save.type='submit';controls.append(save);
     if(data.url)controls.append(external('Open source',data.url));
-    if(kind==='partners'&&index>=0)controls.append(action('Start a bid',()=>edit('bids',-1,{company:form.elements.namedItem('name').value,contact:form.elements.namedItem('contact').value,url:form.elements.namedItem('url').value})));
+    if(kind==='partners'&&index>=0)controls.append(action('Start a bid',async()=>{
+      const value={...data,...Object.fromEntries(new FormData(form))};
+      if(!form.reportValidity())return;
+      if(!await change(d=>{d.partners[index]=value}))return;
+      switchPart('bids');edit('bids',-1,{company:value.name,contact:value.contact,url:value.url});
+    }));
     if(kind==='bids'){
       const draft=form.elements.namedItem('proposal');
       controls.append(action('Draft proposal',()=>{
@@ -215,7 +226,8 @@
     const rows=profile[part].map((r,i)=>({r,i})).filter(({r})=>(!wanted||r.stage===wanted)&&matches(q,...Object.values(r)));
     const active=r=>!['Archived','Won','Lost','Inactive'].includes(r.stage);
     rows.sort((a,b)=>Number(active(b.r))-Number(active(a.r))||(a.r.due||'z').localeCompare(b.r.due||'z')||a.r.name.localeCompare(b.r.name));
-    get('manage-count').textContent=rows.length+' of '+profile[part].length+' '+part;
+    const counts=part==='bids'?['Submitted','Won','Lost'].map(status=>profile.bids.filter(b=>b.stage===status).length+' '+status.toLowerCase()).join(' · '):'';
+    get('manage-count').textContent=rows.length+' of '+profile[part].length+' '+part+(counts?' · '+counts:'');
     if(!rows.length)box.append(node('p','No matching '+part+'.'));
     for(const {r,i} of rows){
       const el=node('article','','entry'),line=node('div','','line'),controls=node('div','','actions');

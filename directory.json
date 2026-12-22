@@ -57,7 +57,8 @@
         "IT bid notices",
         "https://www.sweetwater1.org/department-directory/information-technology/bid-opportunities-information-technology"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "rshs",
@@ -125,7 +126,8 @@
         "Work order alerts",
         "https://support.fieldnation.com/s/article/New-Work-Order-Notifications-for-Service-Providers"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "cabl",
@@ -145,7 +147,8 @@
         "Alerts",
         "https://www.cabl.com/Manage/JobAlerts"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "roadtechs",
@@ -161,7 +164,8 @@
         "HotSheets",
         "https://app.roadtechs.com/JobNotify"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "telaid",
@@ -185,7 +189,8 @@
         "Technician signup",
         "https://portal.techlinksvc.net/signup"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "ig-national",
@@ -197,7 +202,8 @@
         "Join network",
         "https://1099sub.com/join"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "cpt",
@@ -213,7 +219,8 @@
         "Intake form",
         "https://form.jotform.com/251805641072149"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "necessit",
@@ -225,7 +232,8 @@
         "Visit company",
         "https://necessit.tech/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "concert",
@@ -241,7 +249,8 @@
         "Contact",
         "https://www.concerttech.com/contact/?partnership-program="
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "apex",
@@ -253,7 +262,8 @@
         "Partner program",
         "https://apexnetworkgroup.com/partners/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "lvls",
@@ -265,7 +275,8 @@
         "Subcontract form",
         "https://www.lvlstechs.com/subcontract/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "sam",
@@ -281,7 +292,8 @@
         "Search notices",
         "https://sam.gov/search/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "erate",
@@ -293,7 +305,8 @@
         "E-Rate tools",
         "https://www.usac.org/e-rate/resources/tools/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "buildingconnected",
@@ -309,7 +322,8 @@
         "Create account",
         "https://app.buildingconnected.com/create-account"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "dpr",
@@ -325,7 +339,8 @@
         "Contact",
         "https://www.dpr.com/contact-us"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "fortis",
@@ -337,7 +352,8 @@
         "Subcontractors",
         "https://fortisconstruction.com/subcontractors/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "cadence-mcshane",
@@ -349,7 +365,8 @@
         "Trade partners",
         "https://cadencemcshane.com/trade-partners/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "american-constructors",
@@ -361,7 +378,8 @@
         "Bid center",
         "https://americanconstructors.com/bid-center/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "abc-south-texas",
@@ -373,7 +391,8 @@
         "Member directory",
         "https://members.abcsouthtexas.org/directory/Find"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "avispl",
@@ -389,7 +408,8 @@
         "Contact AVI-SPL",
         "https://avispl.com/contact-us/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "ascc",
@@ -405,7 +425,8 @@
         "Prequalify",
         "https://www.asccinc.com/subcontractors/apply"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "workman",
@@ -417,7 +438,8 @@
         "Partner network",
         "https://workmancommunications.com/about/partners-low-voltage-subcontractors/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "midpoint",
@@ -429,7 +451,8 @@
         "Partner intake",
         "https://partners.midpointtechnologygroup.com/partner-intake.html"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "smartlink",
@@ -441,7 +464,8 @@
         "Fiber partner form",
         "https://smartlinkgroup.com/fiber-partner-form/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "wachter",
@@ -457,7 +481,8 @@
         "Careers",
         "https://jobs.lever.co/wachter"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "usa-decom",
@@ -469,7 +494,8 @@
         "Company site",
         "https://usadecommissioning.com/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "itech2",
@@ -481,7 +507,8 @@
         "Company site",
         "https://itech2.co/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "fiber4u",
@@ -517,7 +544,8 @@
         "Find jobs",
         "https://www.fieldlink.net/jobs/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "ies",
@@ -529,7 +557,8 @@
         "Careers",
         "https://www.iescomm.com/careers"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "adecco",
@@ -541,7 +570,8 @@
         "Job search",
         "https://www.adecco.com/en-us/job-search"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "recruitifi",
@@ -553,7 +583,8 @@
         "Agency registration",
         "https://my.recruitifi.com/app/public/agency-registration"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "dice",
@@ -589,7 +620,8 @@
         "Partner application",
         "https://zapier.com/partnerdirectory/apply"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "replit",
@@ -601,7 +633,8 @@
         "Partner application",
         "https://replit.com/partners/solutions-partners/apply"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "techflip",
@@ -613,7 +646,8 @@
         "Agency application",
         "https://www.techflip.io/apply-as-an-agency"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "contra",
@@ -625,7 +659,8 @@
         "Freelance network",
         "https://contra.com/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "braintrust",
@@ -637,7 +672,8 @@
         "Talent network",
         "https://www.usebraintrust.com/"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "arc",
@@ -649,7 +685,8 @@
         "Find work",
         "https://arc.dev/talent"
       ]
-    ]
+    ],
+    "partner": true
   },
   {
     "id": "freelancer",
@@ -732,6 +769,66 @@
       [
         "Browse listings",
         "https://weworkremotely.com/"
+      ]
+    ]
+  },
+  {
+    "id": "linkedin",
+    "name": "LinkedIn",
+    "group": "Other job boards",
+    "about": "Search for contract projects and follow company hiring updates.",
+    "links": [
+      [
+        "Search jobs",
+        "https://www.linkedin.com/jobs/"
+      ]
+    ]
+  },
+  {
+    "id": "indeed",
+    "name": "Indeed",
+    "group": "Other job boards",
+    "about": "Search traveling fiber technician listings nationwide.",
+    "links": [
+      [
+        "Search jobs",
+        "https://www.indeed.com/jobs?q=traveling+fiber+technician&l=United+States"
+      ]
+    ]
+  },
+  {
+    "id": "ziprecruiter",
+    "name": "ZipRecruiter",
+    "group": "Other job boards",
+    "about": "Look for traveling technician and installation assignments.",
+    "links": [
+      [
+        "Search jobs",
+        "https://www.ziprecruiter.com/jobs-search?search=traveling+fiber+technician"
+      ]
+    ]
+  },
+  {
+    "id": "glassdoor",
+    "name": "Glassdoor",
+    "group": "Other job boards",
+    "about": "Compare job postings and employer reviews.",
+    "links": [
+      [
+        "Search jobs",
+        "https://www.glassdoor.com/Job/index.htm"
+      ]
+    ]
+  },
+  {
+    "id": "usajobs",
+    "name": "USAJOBS",
+    "group": "Other job boards",
+    "about": "Search federal positions by occupation and duty station.",
+    "links": [
+      [
+        "Search jobs",
+        "https://www.usajobs.gov/"
       ]
     ]
   }

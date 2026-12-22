@@ -41,7 +41,7 @@ directory.then(data=>{
         const header=node('div','','line');
         const bid=action('+ Bid',()=>startBid(r.name,r.name,r.about,r.links[0][1]),'quick-bid');
         bid.setAttribute('aria-label','Start bid for '+r.name);
-        header.append(node('h3',r.name),bid);
+        header.append(node('h3',r.name));if(!['Other job boards','Staffing'].includes(group))header.append(bid);
         card.append(header,node('p',r.about),links);grid.append(card);
       }
     }
@@ -75,6 +75,12 @@ function startDiscovery(){
   const prefKey='jobbies-filters-1';
   let prefs={hidden:[],saved:[]},jobs=[],loaded=false,limit=25;
   try{const data=JSON.parse(localStorage.getItem(prefKey));if(Array.isArray(data?.hidden)&&Array.isArray(data?.saved))prefs=data}catch{}
+  window.addEventListener('restore-preferences',e=>{
+    const copy=e.detail;
+    if(!copy||![copy.hidden,copy.saved].every(a=>Array.isArray(a)&&a.every(x=>typeof x==='string')))return;
+    prefs={hidden:[...new Set([...prefs.hidden,...copy.hidden])],saved:[...new Set([...prefs.saved,...copy.saved])]};
+    persist();showHidden();if(loaded)show();
+  });
   const persist=()=>{try{localStorage.setItem(prefKey,JSON.stringify(prefs))}catch{get('freshness').textContent='Browser storage is full or unavailable. Preferences will last for this tab only.'}};
   const hide=name=>{
     if(!name.trim()||/\bparsons\b/i.test(name))return;

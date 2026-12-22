@@ -7,10 +7,10 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Jobbies · Contractor Resources</title>
-<link rel="stylesheet" href="style.css?v=20261222b">
-<script src="app.js?v=20261222b" defer></script>
-<script src="discover.js?v=20261222b" defer></script>
-<script src="private.js?v=20261222b" defer></script>
+<link rel="stylesheet" href="style.css?v=20261222c">
+<script src="app.js?v=20261222c" defer></script>
+<script src="discover.js?v=20261222c" defer></script>
+<script src="private.js?v=20261222c" defer></script>
 </head>
 <body>
 <header class="top"><div class="shell brand"><span class="mark" aria-hidden="true">J</span><strong>Jobbies</strong><nav class="site-nav" aria-label="Main">
@@ -49,7 +49,7 @@
 <form id="unlock-form" method="post"><label for="passphrase">Password</label><input type="password" id="passphrase" autocomplete="current-password" required><button class="solid" id="unlock-submit">Unlock</button></form>
 <p id="unlock-message" role="status"></p>
 <details id="setup"><summary>Import private workspace</summary>
-<p>Choose your Jobbies file and set a password for this browser. The file stays on this device.</p>
+<p>Choose Jobbies-Private.json once, or restore an encrypted backup. Private records stay in this browser.</p>
 <form id="restore" method="post"><input id="restore-file" aria-label="Private workspace file" type="file" accept=".json,.jobbies" required>
 <label for="new-key" id="key-label">New local password</label><input id="new-key" type="password" autocomplete="new-password" minlength="10" required>
 <button id="import-btn">Import and unlock</button><span role="status" id="restore-note"></span></form></details>
