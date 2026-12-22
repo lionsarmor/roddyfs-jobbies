@@ -133,28 +133,24 @@ function refreshOptions() {
   }
 }
 const categories = [...document.querySelectorAll('[data-category]')];
-let unlocked = false;
-function updateSection() {
-  const tracker = location.hash === '#tracker';
-  get('contractor-resources').hidden = tracker;
-  get('workspace').hidden = !tracker || !unlocked;
-  get('lock').hidden = !tracker || unlocked;
-  const active = tracker ? 'tracker-tab' : 'resource-tab';
-  for (const id of ['tracker-tab', 'resource-tab']) {
-    if (active === id) get(id).setAttribute('aria-current','page');
+let unlocked=false;
+function updateSection(){
+  const tracker=location.hash==='#tracker',jobs=location.hash==='#jobs';
+  get('contractor-resources').hidden=tracker||jobs;
+  get('find-jobs').hidden=!jobs;
+  get('workspace').hidden=!tracker||!unlocked;
+  get('lock').hidden=!tracker||unlocked;
+  const active=tracker?'tracker-tab':jobs?'jobs-tab':'resource-tab';
+  for (const id of ['tracker-tab','resource-tab','jobs-tab']){
+    if(id===active)get(id).setAttribute('aria-current','page');
     else get(id).removeAttribute('aria-current');
   }
-  document.title = tracker ? 'Jobbies · Job tracker' : 'Jobbies · Contractor Resources';
-  if (!tracker) {
-    get('passphrase').value = '';
-    get('unlock-message').textContent = '';
-    get('business-dialog').close();
-    get('detail').close();
-  }
+  document.title='Jobbies · '+(tracker?'My work':jobs?'Find jobs':'Contractor resources');
+  if (!tracker) {get('passphrase').value='';get('new-key').value='';}
 }
-window.addEventListener('hashchange', () => {
-  updateSection();
-  window.scrollTo(0, 0);
+window.addEventListener('hashchange',()=>{
+  if(location.hash!=='#tracker')document.querySelectorAll('dialog[open]').forEach(d=>d.close());
+  updateSection();window.scrollTo(0,0);
 });
 get('business').addEventListener('click', () => get('business-dialog').showModal());
 get('relock').addEventListener('click', () => location.reload());
@@ -175,22 +171,3 @@ function openTracker(data) {
   unlocked=true;
   refreshOptions(); render(); updateSection();
 }
-const bytes = value => Uint8Array.from(atob(value),ch=>ch.charCodeAt(0));
-get('unlock-form').addEventListener('submit',async event=>{
-  event.preventDefault();
-  const button=get('unlock-submit'), message=get('unlock-message');
-  button.disabled=true; message.textContent='Opening tracker…';
-  try {
-    const res=await fetch('records.enc.json',{cache:'no-store'});
-    if (!res.ok) throw new Error('load');
-    const vault=await res.json();
-    const material=await crypto.subtle.importKey('raw',new TextEncoder().encode(get('passphrase').value),'PBKDF2',false,['deriveKey']);
-    const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes(vault.salt),iterations:vault.iterations,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['decrypt']);
-    const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes(vault.iv)},key,bytes(vault.data));
-    if (location.hash !== '#tracker') return;
-    openTracker(JSON.parse(new TextDecoder().decode(plain)));
-    get('passphrase').value=''; message.textContent=''; get('search').focus();
-  } catch(error) {
-    message.textContent=error.name==='OperationError'?'Incorrect password. Try again.':'Could not open the tracker. Reload and try again.';
-  } finally {button.disabled=false;}
-});

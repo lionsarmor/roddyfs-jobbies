@@ -1,0 +1,738 @@
+[
+  {
+    "id": "purchase",
+    "name": "Public Purchase",
+    "group": "Wyoming",
+    "about": "City and state solicitations. Sign in for full bid documents.",
+    "links": [
+      [
+        "Green River bids",
+        "https://www.publicpurchase.com/gems/greenriver,wy/buyer/public/home"
+      ],
+      [
+        "State bids",
+        "https://www.publicpurchase.com/gems/wyoconstruction,wy/buyer/public/publicInfo"
+      ]
+    ]
+  },
+  {
+    "id": "quest",
+    "name": "QuestCDN",
+    "group": "Wyoming",
+    "about": "Search Wyoming school construction by county or project number.",
+    "links": [
+      [
+        "School projects",
+        "https://qcpi.questcdn.com/cdn/posting/?group=80&provider=1701186"
+      ],
+      [
+        "Bid results",
+        "https://qcpi.questcdn.com/cdn/results/?group=80&provider=1701186"
+      ]
+    ]
+  },
+  {
+    "id": "state",
+    "name": "Wyoming State Construction",
+    "group": "Wyoming",
+    "about": "State agencies, colleges, transportation and school procurement.",
+    "links": [
+      [
+        "Bid directory",
+        "https://stateconstruction.wyo.gov/procurement/bid-listings-contractors"
+      ],
+      [
+        "School documents",
+        "https://stateconstruction.wyo.gov/school-facilities/procurement-docs-sfd"
+      ]
+    ]
+  },
+  {
+    "id": "sweetwater1",
+    "name": "Sweetwater Schools IT Bids",
+    "group": "Wyoming",
+    "about": "Sweetwater County School District No. 1 network, wiring and equipment bids.",
+    "links": [
+      [
+        "IT bid notices",
+        "https://www.sweetwater1.org/department-directory/information-technology/bid-opportunities-information-technology"
+      ]
+    ]
+  },
+  {
+    "id": "rshs",
+    "name": "Rock Springs High School",
+    "group": "Wyoming",
+    "about": "Sweetwater County · Quest #10466286. Plan holders have the drawings. Check awards separately.",
+    "links": [
+      [
+        "Plan holders",
+        "https://qcpi.questcdn.com/cdn/view_plan_holders/?project_id=10466286&path=269&group=80&provider=1701186&projType=all"
+      ],
+      [
+        "Bid notice (PDF)",
+        "https://resources.finalsite.net/images/v1796835661/sweetwater1org/beupvsj2r4y8lii3tqyt/InvitationtoBid-NewRSHS.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "kem",
+    "name": "Kemmerer school access controls",
+    "group": "Wyoming",
+    "about": "Lincoln County · Quest #10466347. Contact firms that obtained the plans.",
+    "links": [
+      [
+        "Plan holders",
+        "https://qcpi.questcdn.com/cdn/view_plan_holders/?project_id=10466347&path=269&group=80&provider=1701186&projType=all"
+      ]
+    ]
+  },
+  {
+    "id": "sweet",
+    "name": "Sweetwater Technology Services",
+    "group": "Wyoming",
+    "about": "Ask about local IT installation and on-site support coverage in southwest Wyoming.",
+    "links": [
+      [
+        "Contact team",
+        "https://www.sweetwater-tech.com/about-us/contact-us/"
+      ]
+    ]
+  },
+  {
+    "id": "1gc",
+    "name": "1GC",
+    "group": "Wyoming",
+    "about": "Review Wyoming service areas for field support and subcontract coverage.",
+    "links": [
+      [
+        "Wyoming coverage",
+        "https://1gc.co/service-areas/wyoming/"
+      ]
+    ]
+  },
+  {
+    "id": "fieldnation",
+    "name": "Field Nation",
+    "group": "Field work",
+    "about": "Independent IT work orders, site surveys, break/fix and installation calls.",
+    "links": [
+      [
+        "Work orders",
+        "https://app.fieldnation.com/workorders/"
+      ],
+      [
+        "Work order alerts",
+        "https://support.fieldnation.com/s/article/New-Work-Order-Notifications-for-Service-Providers"
+      ]
+    ]
+  },
+  {
+    "id": "cabl",
+    "name": "CABL.com",
+    "group": "Field work",
+    "about": "Telecom, outside plant, cable installation and fiber splicing contracts.",
+    "links": [
+      [
+        "Browse work",
+        "https://www.cabl.com/jobs"
+      ],
+      [
+        "Register",
+        "https://www.cabl.com/Account/Register"
+      ],
+      [
+        "Alerts",
+        "https://www.cabl.com/Manage/JobAlerts"
+      ]
+    ]
+  },
+  {
+    "id": "roadtechs",
+    "name": "Roadtechs",
+    "group": "Field work",
+    "about": "Travel assignments, industrial outages and trades. Check each listing for per diem.",
+    "links": [
+      [
+        "Search jobs",
+        "https://app.roadtechs.com/"
+      ],
+      [
+        "HotSheets",
+        "https://app.roadtechs.com/JobNotify"
+      ]
+    ]
+  },
+  {
+    "id": "telaid",
+    "name": "Telaid",
+    "group": "Field work",
+    "about": "Technology rollout and installation partner program for field technicians.",
+    "links": [
+      [
+        "Partner program",
+        "https://www.telaid.com/company/partners/"
+      ]
+    ]
+  },
+  {
+    "id": "techlink",
+    "name": "TechLink Services",
+    "group": "Field work",
+    "about": "Join the technician network for site visits, installations and repairs.",
+    "links": [
+      [
+        "Technician signup",
+        "https://portal.techlinksvc.net/signup"
+      ]
+    ]
+  },
+  {
+    "id": "ig-national",
+    "name": "IG National / 1099sub",
+    "group": "Field work",
+    "about": "Register for independent field assignments and equipment installation.",
+    "links": [
+      [
+        "Join network",
+        "https://1099sub.com/join"
+      ]
+    ]
+  },
+  {
+    "id": "cpt",
+    "name": "CPT Network Solutions",
+    "group": "Field work",
+    "about": "Network upgrades, point-of-sale systems and low-voltage cabling.",
+    "links": [
+      [
+        "Field tech program",
+        "https://cptnetworks.com/field-tech/"
+      ],
+      [
+        "Intake form",
+        "https://form.jotform.com/251805641072149"
+      ]
+    ]
+  },
+  {
+    "id": "necessit",
+    "name": "NecessIT Technology Services",
+    "group": "Field work",
+    "about": "Retail IT, point-of-sale equipment, VoIP and on-site support.",
+    "links": [
+      [
+        "Visit company",
+        "https://necessit.tech/"
+      ]
+    ]
+  },
+  {
+    "id": "concert",
+    "name": "Concert Technologies",
+    "group": "Field work",
+    "about": "National IT rollouts, data center support and demarc extensions.",
+    "links": [
+      [
+        "Partnerships",
+        "https://www.concerttech.com/partnership-program/"
+      ],
+      [
+        "Contact",
+        "https://www.concerttech.com/contact/?partnership-program="
+      ]
+    ]
+  },
+  {
+    "id": "apex",
+    "name": "Apex Network Group",
+    "group": "Field work",
+    "about": "Apply to the network of installation and field service partners.",
+    "links": [
+      [
+        "Partner program",
+        "https://apexnetworkgroup.com/partners/"
+      ]
+    ]
+  },
+  {
+    "id": "lvls",
+    "name": "LVLS Integration",
+    "group": "Field work",
+    "about": "Subcontracting for low-voltage installation crews and technicians.",
+    "links": [
+      [
+        "Subcontract form",
+        "https://www.lvlstechs.com/subcontract/"
+      ]
+    ]
+  },
+  {
+    "id": "sam",
+    "name": "SAM.gov",
+    "group": "Bids & construction",
+    "about": "Federal solicitations, agency notices and award information.",
+    "links": [
+      [
+        "Contracting",
+        "https://sam.gov/contracting"
+      ],
+      [
+        "Search notices",
+        "https://sam.gov/search/"
+      ]
+    ]
+  },
+  {
+    "id": "erate",
+    "name": "USAC E-Rate",
+    "group": "Bids & construction",
+    "about": "Find school and library requests for bids in FCC Form 470 filings.",
+    "links": [
+      [
+        "E-Rate tools",
+        "https://www.usac.org/e-rate/resources/tools/"
+      ]
+    ]
+  },
+  {
+    "id": "buildingconnected",
+    "name": "BuildingConnected",
+    "group": "Bids & construction",
+    "about": "General contractor invitations and subcontractor bid management.",
+    "links": [
+      [
+        "Bid board",
+        "https://app.buildingconnected.com/"
+      ],
+      [
+        "Create account",
+        "https://app.buildingconnected.com/create-account"
+      ]
+    ]
+  },
+  {
+    "id": "dpr",
+    "name": "DPR Construction",
+    "group": "Bids & construction",
+    "about": "Trade partner prequalification for construction and data center packages.",
+    "links": [
+      [
+        "Prequalify",
+        "https://www.dpr.com/subcontractor-prequalification"
+      ],
+      [
+        "Contact",
+        "https://www.dpr.com/contact-us"
+      ]
+    ]
+  },
+  {
+    "id": "fortis",
+    "name": "Fortis",
+    "group": "Bids & construction",
+    "about": "Subcontractor qualification information for commercial construction.",
+    "links": [
+      [
+        "Subcontractors",
+        "https://fortisconstruction.com/subcontractors/"
+      ]
+    ]
+  },
+  {
+    "id": "cadence-mcshane",
+    "name": "Cadence McShane",
+    "group": "Bids & construction",
+    "about": "Register as a trade partner for commercial construction projects.",
+    "links": [
+      [
+        "Trade partners",
+        "https://cadencemcshane.com/trade-partners/"
+      ]
+    ]
+  },
+  {
+    "id": "american-constructors",
+    "name": "American Constructors",
+    "group": "Bids & construction",
+    "about": "Review current bidding opportunities and supplier information.",
+    "links": [
+      [
+        "Bid center",
+        "https://americanconstructors.com/bid-center/"
+      ]
+    ]
+  },
+  {
+    "id": "abc-south-texas",
+    "name": "ABC South Texas",
+    "group": "Bids & construction",
+    "about": "Find contractors and suppliers in the South Texas membership directory.",
+    "links": [
+      [
+        "Member directory",
+        "https://members.abcsouthtexas.org/directory/Find"
+      ]
+    ]
+  },
+  {
+    "id": "avispl",
+    "name": "AVI-SPL",
+    "group": "Telecom & AV",
+    "about": "Commercial audiovisual systems and communications installations.",
+    "links": [
+      [
+        "Subcontractor portal",
+        "https://subcontractor.avispl.com/"
+      ],
+      [
+        "Contact AVI-SPL",
+        "https://avispl.com/contact-us/"
+      ]
+    ]
+  },
+  {
+    "id": "ascc",
+    "name": "ASCC",
+    "group": "Telecom & AV",
+    "about": "Structured cabling, installation, termination and testing.",
+    "links": [
+      [
+        "Requirements",
+        "https://www.asccinc.com/subcontractors"
+      ],
+      [
+        "Prequalify",
+        "https://www.asccinc.com/subcontractors/apply"
+      ]
+    ]
+  },
+  {
+    "id": "workman",
+    "name": "Workman Communications",
+    "group": "Telecom & AV",
+    "about": "Low-voltage partners for copper, fiber, racks and network installation.",
+    "links": [
+      [
+        "Partner network",
+        "https://workmancommunications.com/about/partners-low-voltage-subcontractors/"
+      ]
+    ]
+  },
+  {
+    "id": "midpoint",
+    "name": "MidPoint Technology Group",
+    "group": "Telecom & AV",
+    "about": "Trade partner intake for cabling, audiovisual, security and IT projects.",
+    "links": [
+      [
+        "Partner intake",
+        "https://partners.midpointtechnologygroup.com/partner-intake.html"
+      ]
+    ]
+  },
+  {
+    "id": "smartlink",
+    "name": "Smartlink",
+    "group": "Telecom & AV",
+    "about": "Data center fiber crews, ribbon splicing, MPO/MTP and testing.",
+    "links": [
+      [
+        "Fiber partner form",
+        "https://smartlinkgroup.com/fiber-partner-form/"
+      ]
+    ]
+  },
+  {
+    "id": "wachter",
+    "name": "Wachter",
+    "group": "Telecom & AV",
+    "about": "Vendor portal and technician openings for network and cabling rollouts.",
+    "links": [
+      [
+        "Vendors",
+        "https://vendors.wachter.com/"
+      ],
+      [
+        "Careers",
+        "https://jobs.lever.co/wachter"
+      ]
+    ]
+  },
+  {
+    "id": "usa-decom",
+    "name": "USA Decom",
+    "group": "Telecom & AV",
+    "about": "Facility shutdowns, data center equipment removal and decommissioning.",
+    "links": [
+      [
+        "Company site",
+        "https://usadecommissioning.com/"
+      ]
+    ]
+  },
+  {
+    "id": "itech2",
+    "name": "ITECH2",
+    "group": "Telecom & AV",
+    "about": "Low-voltage cabling, network infrastructure and new construction.",
+    "links": [
+      [
+        "Company site",
+        "https://itech2.co/"
+      ]
+    ]
+  },
+  {
+    "id": "fiber4u",
+    "name": "Fiber Optic Services 4U",
+    "group": "Telecom & AV",
+    "about": "Contractor intake for fiber splicing and OTDR testing.",
+    "links": [
+      [
+        "Contractor application",
+        "https://www.fiberopticservices4u.com/apply/contractor"
+      ]
+    ]
+  },
+  {
+    "id": "sky",
+    "name": "SkyRock Communications",
+    "group": "Telecom & AV",
+    "about": "Past CABL call for outside plant fiber splicing crews. Check current availability.",
+    "links": [
+      [
+        "Original listing",
+        "https://cabl.co/jobs/129707-OSP-Fiber-Splicing-Subs-Crews-ready-to-Mobilize"
+      ]
+    ]
+  },
+  {
+    "id": "fieldlink",
+    "name": "FieldLink",
+    "group": "Staffing",
+    "about": "Network infrastructure staffing for low voltage, data centers and telecommunications.",
+    "links": [
+      [
+        "Find jobs",
+        "https://www.fieldlink.net/jobs/"
+      ]
+    ]
+  },
+  {
+    "id": "ies",
+    "name": "IES Communications",
+    "group": "Staffing",
+    "about": "Structured cabling, security, audiovisual and infrastructure positions.",
+    "links": [
+      [
+        "Careers",
+        "https://www.iescomm.com/careers"
+      ]
+    ]
+  },
+  {
+    "id": "adecco",
+    "name": "Adecco",
+    "group": "Staffing",
+    "about": "Search temporary, contract and direct-hire assignments by location.",
+    "links": [
+      [
+        "Job search",
+        "https://www.adecco.com/en-us/job-search"
+      ]
+    ]
+  },
+  {
+    "id": "recruitifi",
+    "name": "RecruitiFi",
+    "group": "Staffing",
+    "about": "Agency registration for recruiting and talent sourcing partners.",
+    "links": [
+      [
+        "Agency registration",
+        "https://my.recruitifi.com/app/public/agency-registration"
+      ]
+    ]
+  },
+  {
+    "id": "dice",
+    "name": "Dice",
+    "group": "Staffing",
+    "about": "Search technical contract roles. Check whether the client accepts corp-to-corp work.",
+    "links": [
+      [
+        "Contract search",
+        "https://www.dice.com/jobs"
+      ]
+    ]
+  },
+  {
+    "id": "tek",
+    "name": "TEKsystems",
+    "group": "Staffing",
+    "about": "Technology staffing and infrastructure assignments. Check employment terms.",
+    "links": [
+      [
+        "Search roles",
+        "https://careers.teksystems.com/us/en/"
+      ]
+    ]
+  },
+  {
+    "id": "zapier",
+    "name": "Zapier",
+    "group": "Software & freelance",
+    "about": "Apply for the solutions partner directory for automation and integration work.",
+    "links": [
+      [
+        "Partner application",
+        "https://zapier.com/partnerdirectory/apply"
+      ]
+    ]
+  },
+  {
+    "id": "replit",
+    "name": "Replit Solutions Partners",
+    "group": "Software & freelance",
+    "about": "Solutions partner program for software agencies and developers.",
+    "links": [
+      [
+        "Partner application",
+        "https://replit.com/partners/solutions-partners/apply"
+      ]
+    ]
+  },
+  {
+    "id": "techflip",
+    "name": "TechFlip",
+    "group": "Software & freelance",
+    "about": "Agency applications for web, backend, AI and connected-device projects.",
+    "links": [
+      [
+        "Agency application",
+        "https://www.techflip.io/apply-as-an-agency"
+      ]
+    ]
+  },
+  {
+    "id": "contra",
+    "name": "Contra",
+    "group": "Software & freelance",
+    "about": "Independent projects, services and freelance portfolios.",
+    "links": [
+      [
+        "Freelance network",
+        "https://contra.com/"
+      ]
+    ]
+  },
+  {
+    "id": "braintrust",
+    "name": "Braintrust",
+    "group": "Software & freelance",
+    "about": "Technology talent network for remote and freelance assignments.",
+    "links": [
+      [
+        "Talent network",
+        "https://www.usebraintrust.com/"
+      ]
+    ]
+  },
+  {
+    "id": "arc",
+    "name": "Arc",
+    "group": "Software & freelance",
+    "about": "Freelance and remote development work.",
+    "links": [
+      [
+        "Find work",
+        "https://arc.dev/talent"
+      ]
+    ]
+  },
+  {
+    "id": "freelancer",
+    "name": "Freelancer",
+    "group": "Software & freelance",
+    "about": "Browse client projects for networks, electronics, automation and software.",
+    "links": [
+      [
+        "Project board",
+        "https://www.freelancer.com/jobs/"
+      ]
+    ]
+  },
+  {
+    "id": "jobicy",
+    "name": "Jobicy",
+    "group": "Software & freelance",
+    "about": "Remote technical listings. Check location and contract restrictions.",
+    "links": [
+      [
+        "Remote jobs",
+        "https://jobicy.com/"
+      ]
+    ]
+  },
+  {
+    "id": "roaddog",
+    "name": "RoadDogJobs",
+    "group": "Field work",
+    "about": "Travel construction, outages, industrial field assignments and per diem search.",
+    "links": [
+      [
+        "Browse listings",
+        "https://www.roaddogjobs.com/search"
+      ]
+    ]
+  },
+  {
+    "id": "clearance",
+    "name": "ClearanceJobs",
+    "group": "Staffing",
+    "about": "Federal contractor positions. Check each listing for clearance requirements.",
+    "links": [
+      [
+        "Browse listings",
+        "https://www.clearancejobs.com/"
+      ]
+    ]
+  },
+  {
+    "id": "afl",
+    "name": "AFL",
+    "group": "Telecom & AV",
+    "about": "Fiber installation, splicing and field service careers.",
+    "links": [
+      [
+        "Browse listings",
+        "https://www.aflglobal.com/en/Careers"
+      ]
+    ]
+  },
+  {
+    "id": "leidos",
+    "name": "Leidos",
+    "group": "Staffing",
+    "about": "Federal infrastructure, communications and deployment work.",
+    "links": [
+      [
+        "Browse listings",
+        "https://careers.leidos.com/"
+      ]
+    ]
+  },
+  {
+    "id": "wwr",
+    "name": "We Work Remotely",
+    "group": "Software & freelance",
+    "about": "Remote technical support, software development and contract roles.",
+    "links": [
+      [
+        "Browse listings",
+        "https://weworkremotely.com/"
+      ]
+    ]
+  }
+]

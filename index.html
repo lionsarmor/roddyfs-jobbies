@@ -7,55 +7,60 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Jobbies · Contractor Resources</title>
-<link rel="stylesheet" href="style.css?v=20261222">
-<script src="app.js?v=20261222" defer></script>
+<link rel="stylesheet" href="style.css?v=20261222b">
+<script src="app.js?v=20261222b" defer></script>
+<script src="discover.js?v=20261222b" defer></script>
+<script src="private.js?v=20261222b" defer></script>
 </head>
 <body>
 <header class="top"><div class="shell brand"><span class="mark" aria-hidden="true">J</span><strong>Jobbies</strong><nav class="site-nav" aria-label="Main">
-  <a href="#contractor-resources" id="resource-tab" aria-current="page">Contractor Resources</a>
-  <a href="#tracker" id="tracker-tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Job tracker</a>
+  <a href="#contractor-resources" id="resource-tab" aria-current="page">Resources</a>
+  <a href="#jobs" id="jobs-tab">Find jobs</a>
+  <a href="#tracker" id="tracker-tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>My work</a>
 </nav></div></header>
 <main class="shell">
-<section id="contractor-resources" aria-labelledby="resource-title">
-  <h1 id="resource-title">Contractor Resources</h1>
-  <p class="resources-intro">Find Wyoming bids, check results and reach contractors who may need local installation crews.</p>
-  <div class="resource-grid">
-    <article class="panel">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 18V9m5 9V9m4 9V9m5 9V9M2 7l10-5 10 5H2Z"/></svg>
-      <h3>Public Purchase</h3>
-      <p>Check City of Green River bids and Wyoming state contracts. Sign in to see full listings.</p>
-      <a target="_blank" rel="noopener noreferrer" href="https://www.publicpurchase.com/gems/greenriver,wy/buyer/public/home">Green River bids</a>
-      <a target="_blank" rel="noopener noreferrer" href="https://www.publicpurchase.com/gems/wyoconstruction,wy/buyer/public/publicInfo">Wyoming state bids</a>
-    </article>
-    <article class="panel">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h12v5M3 3v17h6M6 7h5M6 11h2M20 20l-3-3"/><circle cx="14" cy="14" r="4.5"/></svg>
-      <h3>QuestCDN</h3>
-      <p>Search school construction projects by county or Quest number. Open a project to view plan holders.</p>
-      <a target="_blank" rel="noopener noreferrer" href="https://qcpi.questcdn.com/cdn/posting/?group=80&amp;provider=1701186">Wyoming school projects</a>
-      <a target="_blank" rel="noopener noreferrer" href="https://qcpi.questcdn.com/cdn/results/?group=80&amp;provider=1701186">School bid results</a>
-    </article>
-    <article class="panel">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-2a9 9 0 0 1 6-8.5M21 18v-2a9 9 0 0 0-6-8.5M9 13V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v7M2 18h20v2H2Z"/></svg>
-      <h3>Wyoming State Construction</h3>
-      <p>Browse the state’s directory of agency, college and transportation bids, plus vendor registration guidance.</p>
-      <a target="_blank" rel="noopener noreferrer" href="https://stateconstruction.wyo.gov/procurement/bid-listings-contractors">Contractor bid directory</a>
-      <a target="_blank" rel="noopener noreferrer" href="https://stateconstruction.wyo.gov/school-facilities/procurement-docs-sfd">School procurement documents</a>
-    </article>
-  </div>
-  <section class="panel plan-holders" aria-labelledby="plan-title">
-    <h3 id="plan-title">Local project contacts</h3>
-    <p>See which firms obtained project plans from QuestCDN. A listing doesn’t confirm a contract award or an open job.</p>
-    <a target="_blank" rel="noopener noreferrer" href="https://qcpi.questcdn.com/cdn/view_plan_holders/?project_id=10466286&amp;path=269&amp;group=80&amp;provider=1701186&amp;projType=all"><span>Rock Springs High School buildout<small>Sweetwater County · Quest #10466286</small></span><span>View plan holders</span></a>
-    <a target="_blank" rel="noopener noreferrer" href="https://qcpi.questcdn.com/cdn/view_plan_holders/?project_id=10466347&amp;path=269&amp;group=80&amp;provider=1701186&amp;projType=all"><span>Kemmerer school access controls<small>Lincoln County · Quest #10466347</small></span><span>View plan holders</span></a>
-  </section>
+<section id="contractor-resources" class="page">
+  <h1>Contractor resources</h1>
+  <p class="intro-text">Find bids, field work and companies looking for installation partners.</p>
+  <div class="finder"><input type="search" id="resource-query" placeholder="Search by company, trade, project or location" aria-label="Search resources"><select id="resource-group" aria-label="Resource category"><option value="">All categories</option></select></div>
+  <div class="count"><span id="resource-count" role="status">Loading resources…</span><button id="resource-clear">Clear filters</button></div>
+  <div id="resource-list"></div>
 </section>
-<section id="lock" class="unlock panel" hidden><h1>Unlock job tracker</h1><p>Your records are decrypted in this browser.</p><form id="unlock-form" method="post"><label for="passphrase">Tracker password</label><input type="password" id="passphrase" autocomplete="current-password" required><button class="solid" id="unlock-submit">Unlock</button></form><p id="unlock-message" role="status"></p></section>
-<div id="workspace" hidden>
-<section class="intro"><div><h1>Job tracker</h1><p>Applications, leads, and jobs to revisit after licensing.</p></div><div class="intro-actions">
-<button id="business" type="button" aria-haspopup="dialog" aria-controls="business-dialog">Business Information</button>
-<button id="export" class="solid">Export CSV</button>
-<button type="button" id="relock">Lock tracker</button>
-</div></section>
+<section id="find-jobs" hidden class="page">
+  <h1>Find jobs</h1><p class="intro-text" id="freshness" role="status">Loading current listings…</p>
+  <div class="finder"><input id="find" type="search" aria-label="Search new jobs" placeholder="Search by role, employer, location or skill"><button id="show-filters" aria-controls="criteria" aria-expanded="false">Filters</button></div>
+  <form class="criteria panel" hidden id="criteria">
+    <label>Minimum base pay ($/hr)<input type="number" id="hourly" min="0" step=".5" placeholder="Any"></label>
+    <label>Travel<select id="travel-match"><option value="">Any travel</option><option value="100">100% stated</option><option value="75">75% or more</option><option value="50">50% or more</option><option value="1">Travel mentioned</option></select></label>
+    <label>Qualifications<select id="skills"><option value="standard">Hide senior and licensed electrical roles</option><option value="field">Field, telecom and IT experience</option><option value="all">Show all qualifications</option></select></label>
+    <label class="check"><input type="checkbox" id="diem"> Per diem offered</label>
+    <label class="check"><input type="checkbox" id="lodging"> Lodging covered</label>
+    <label class="check"><input type="checkbox" id="saved-only"> Saved jobs only</label>
+    <p>Pay uses the posted hourly minimum. No overtime or allowances are added. Open each posting to verify requirements.</p>
+  </form>
+  <div class="count"><span id="job-count" role="status"></span><button id="reset-match">Clear filters</button></div>
+  <details class="preferences"><summary>Hidden companies and feed status</summary>
+  <form id="hide-company"><input id="exclude" required placeholder="Employer name" aria-label="Employer name"><button>Hide company</button></form><div id="excluded"></div><div id="feeds"></div></details>
+  <div id="results"></div><button id="next-jobs" hidden>Show more jobs</button>
+</section>
+<section id="lock" class="unlock panel" hidden>
+<h1>My work</h1>
+<p id="lock-copy">Unlock your job tracker, partners, bids and files.</p>
+<form id="unlock-form" method="post"><label for="passphrase">Password</label><input type="password" id="passphrase" autocomplete="current-password" required><button class="solid" id="unlock-submit">Unlock</button></form>
+<p id="unlock-message" role="status"></p>
+<details id="setup"><summary>Import private workspace</summary>
+<p>Choose your Jobbies file and set a password for this browser. The file stays on this device.</p>
+<form id="restore" method="post"><input id="restore-file" aria-label="Private workspace file" type="file" accept=".json,.jobbies" required>
+<label for="new-key" id="key-label">New local password</label><input id="new-key" type="password" autocomplete="new-password" minlength="10" required>
+<button id="import-btn">Import and unlock</button><span role="status" id="restore-note"></span></form></details>
+</section>
+<div id="workspace" class="page" hidden>
+<header class="bar"><h1>My work</h1><div class="intro-actions"><button id="business" type="button">Business info</button><button id="backup">Back up</button><button id="relock">Lock</button></div></header>
+<nav class="categories private-nav" aria-label="Private sections">
+<button data-part="history" aria-pressed="true">Tracker</button><button data-part="partners">Partners</button><button data-part="bids">Bids</button><button data-part="files">Files &amp; answers</button>
+</nav>
+<p class="notice" id="notice" role="status"></p>
+<section id="history">
 <section class="stats" aria-label="Application summary"><div><span>Applications found</span><strong id="total">—</strong></div><div><span>Employers</span><strong id="companies">—</strong></div><div><span>Interviews</span><strong id="interviews">—</strong></div></section>
 <nav class="categories" aria-label="Job tracker sections"><button data-category="Applications" aria-pressed="true">Applications</button><button data-category="Suggestions" aria-pressed="false">Suggestions</button><button data-category="License required" aria-pressed="false">License required</button><button data-category="RoddyFS contracts" aria-pressed="false">RoddyFS contracts</button></nav>
 <div id="job-list">
@@ -66,8 +71,25 @@
 </section>
 <p class="note">Dates use Wyoming time. When the submission date is unavailable, the record shows the date of the first relevant email. Suggestions show the saved or contact date. Open a record for sources and follow-up details.</p>
 </div>
+
+<button id="export">Export CSV</button>
+</section>
+<section id="manage" hidden>
+  <div class="finder"><input id="manage-search" type="search" aria-label="Search private records"><select id="stage" aria-label="Filter by status"></select><button class="solid" id="add-item">Add</button></div>
+  <div id="manage-count" class="count" role="status"></div>
+  <div id="manage-list"></div>
+</section>
+<section id="library" hidden>
+  <div class="finder"><input type="search" id="library-search" placeholder="Search résumés, documents and saved answers" aria-label="Search files and answers"></div>
+  <div class="bar"><h2>Résumés &amp; documents</h2><button id="upload">Add file</button><input type="file" hidden accept=".doc,.docx,.pdf,.txt" id="document"></div>
+  <div id="files-list"></div>
+  <div class="bar"><h2>Saved answers</h2><button id="add-answer">Add answer</button></div>
+  <div id="answers-list"></div>
+</section>
+<p class="note">Private edits are encrypted in this browser. Use Back up before changing browsers or clearing site data.</p>
 </div>
 </main>
+<dialog id="editor"><form method="dialog" class="dialog-head"><h2 id="edit-title">Details</h2><button>Close</button></form><div id="editor-content"></div></dialog>
 <dialog id="detail"><form method="dialog" class="dialog-head"><h2 id="detail-title"></h2><button aria-label="Close application details">Close</button></form><div id="detail-body"></div></dialog>
 <dialog id="business-dialog" aria-labelledby="business-heading">
   <form method="dialog" class="dialog-head"><h2 id="business-heading">Business Information</h2><button aria-label="Close business information">Close</button></form>

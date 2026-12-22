@@ -19,7 +19,9 @@ jobs:
         with:
           node-version: 24
       - name: Read public job feeds
-        run: node scripts/refresh.mjs
+        run: |
+          node scripts/refresh.mjs
+          node scripts/test.mjs
       - name: Publish only the listing snapshot
         env:
           GH_TOKEN: ${{ github.token }}
