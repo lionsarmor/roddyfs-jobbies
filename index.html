@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Jobbies · Contractor Resources</title>
+<link rel="stylesheet" href="style.css?v=20261222">
+<script src="app.js?v=20261222" defer></script>
+</head>
+<body>
+<header class="top"><div class="shell brand"><span class="mark" aria-hidden="true">J</span><strong>Jobbies</strong><nav class="site-nav" aria-label="Main">
+  <a href="#contractor-resources" id="resource-tab" aria-current="page">Contractor Resources</a>
+  <a href="#tracker" id="tracker-tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Job tracker</a>
+</nav></div></header>
+<main class="shell">
+<section id="contractor-resources" aria-labelledby="resource-title">
+  <h1 id="resource-title">Contractor Resources</h1>
+  <p class="resources-intro">Find Wyoming bids, check results and reach contractors who may need local installation crews.</p>
+  <div class="resource-grid">
+    <article class="panel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 18V9m5 9V9m4 9V9m5 9V9M2 7l10-5 10 5H2Z"/></svg>
+      <h3>Public Purchase</h3>
+      <p>Check City of Green River bids and Wyoming state contracts. Sign in to see full listings.</p>
+      <a target="_blank" rel="noopener noreferrer" href="https://www.publicpurchase.com/gems/greenriver,wy/buyer/public/home">Green River bids</a>
+      <a target="_blank" rel="noopener noreferrer" href="https://www.publicpurchase.com/gems/wyoconstruction,wy/buyer/public/publicInfo">Wyoming state bids</a>
+    </article>
+    <article class="panel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h12v5M3 3v17h6M6 7h5M6 11h2M20 20l-3-3"/><circle cx="14" cy="14" r="4.5"/></svg>
+      <h3>QuestCDN</h3>
+      <p>Search school construction projects by county or Quest number. Open a project to view plan holders.</p>
+      <a target="_blank" rel="noopener noreferrer" href="https://qcpi.questcdn.com/cdn/posting/?group=80&amp;provider=1701186">Wyoming school projects</a>
+      <a target="_blank" rel="noopener noreferrer" href="https://qcpi.questcdn.com/cdn/results/?group=80&amp;provider=1701186">School bid results</a>
+    </article>
+    <article class="panel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-2a9 9 0 0 1 6-8.5M21 18v-2a9 9 0 0 0-6-8.5M9 13V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v7M2 18h20v2H2Z"/></svg>
+      <h3>Wyoming State Construction</h3>
+      <p>Browse the state’s directory of agency, college and transportation bids, plus vendor registration guidance.</p>
+      <a target="_blank" rel="noopener noreferrer" href="https://stateconstruction.wyo.gov/procurement/bid-listings-contractors">Contractor bid directory</a>
+      <a target="_blank" rel="noopener noreferrer" href="https://stateconstruction.wyo.gov/school-facilities/procurement-docs-sfd">School procurement documents</a>
+    </article>
+  </div>
+  <section class="panel plan-holders" aria-labelledby="plan-title">
+    <h3 id="plan-title">Local project contacts</h3>
+    <p>See which firms obtained project plans from QuestCDN. A listing doesn’t confirm a contract award or an open job.</p>
+    <a target="_blank" rel="noopener noreferrer" href="https://qcpi.questcdn.com/cdn/view_plan_holders/?project_id=10466286&amp;path=269&amp;group=80&amp;provider=1701186&amp;projType=all"><span>Rock Springs High School buildout<small>Sweetwater County · Quest #10466286</small></span><span>View plan holders</span></a>
+    <a target="_blank" rel="noopener noreferrer" href="https://qcpi.questcdn.com/cdn/view_plan_holders/?project_id=10466347&amp;path=269&amp;group=80&amp;provider=1701186&amp;projType=all"><span>Kemmerer school access controls<small>Lincoln County · Quest #10466347</small></span><span>View plan holders</span></a>
+  </section>
+</section>
+<section id="lock" class="unlock panel" hidden><h1>Unlock job tracker</h1><p>Your records are decrypted in this browser.</p><form id="unlock-form" method="post"><label for="passphrase">Tracker password</label><input type="password" id="passphrase" autocomplete="current-password" required><button class="solid" id="unlock-submit">Unlock</button></form><p id="unlock-message" role="status"></p></section>
+<div id="workspace" hidden>
+<section class="intro"><div><h1>Job tracker</h1><p>Applications, leads, and jobs to revisit after licensing.</p></div><div class="intro-actions">
+<button id="business" type="button" aria-haspopup="dialog" aria-controls="business-dialog">Business Information</button>
+<button id="export" class="solid">Export CSV</button>
+<button type="button" id="relock">Lock tracker</button>
+</div></section>
+<section class="stats" aria-label="Application summary"><div><span>Applications found</span><strong id="total">—</strong></div><div><span>Employers</span><strong id="companies">—</strong></div><div><span>Interviews</span><strong id="interviews">—</strong></div></section>
+<nav class="categories" aria-label="Job tracker sections"><button data-category="Applications" aria-pressed="true">Applications</button><button data-category="Suggestions" aria-pressed="false">Suggestions</button><button data-category="License required" aria-pressed="false">License required</button><button data-category="RoddyFS contracts" aria-pressed="false">RoddyFS contracts</button></nav>
+<div id="job-list">
+<section class="panel" aria-label="Job records">
+<div class="toolbar"><label class="search">Search jobs<input id="search" type="search" placeholder="Company, role, location, or contact"></label><label>Status<select id="status"><option value="">All statuses</option></select></label><label>Work type<select id="type"><option value="">All work types</option></select></label><label>Travel<select id="travel"><option value="">Any travel</option><option value="100">100% travel</option><option value="required">Travel mentioned</option><option value="unknown">Unspecified</option></select></label></div>
+<div class="table-meta"><span id="shown" aria-live="polite">Loading applications…</span><button id="reset" type="button">Clear filters</button></div>
+<div class="scroll" tabindex="0" aria-label="Scrollable applications table"><table><thead><tr><th scope="col"><button data-sort="date">Date</button></th><th scope="col"><button data-sort="company">Company / role</button></th><th scope="col"><button data-sort="status">Status</button></th><th scope="col"><button data-sort="workType">Work type</button></th><th scope="col"><button data-sort="location">Location / travel</button></th><th scope="col"><button data-sort="payMin">Pay range</button></th><th scope="col">Details</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<p class="note">Dates use Wyoming time. When the submission date is unavailable, the record shows the date of the first relevant email. Suggestions show the saved or contact date. Open a record for sources and follow-up details.</p>
+</div>
+</div>
+</main>
+<dialog id="detail"><form method="dialog" class="dialog-head"><h2 id="detail-title"></h2><button aria-label="Close application details">Close</button></form><div id="detail-body"></div></dialog>
+<dialog id="business-dialog" aria-labelledby="business-heading">
+  <form method="dialog" class="dialog-head"><h2 id="business-heading">Business Information</h2><button aria-label="Close business information">Close</button></form>
+  <p class="business-name">Roddy Field Services</p>
+  <p>To view or copy the EIN, sign in to the private site, unlock the tracker and select Business Information.</p>
+  <a class="private-link" href="https://jobbies.jamesmweeksjr.chatgpt.site/" target="_blank" rel="noopener noreferrer">Open private Jobbies ↗</a>
+</dialog>
+</body></html>
