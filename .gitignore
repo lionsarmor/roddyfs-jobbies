@@ -1,0 +1,7 @@
+*.jobbies
+*Private*
+*.docx
+*.pdf
+*.key
+.env*
+node_modules/
