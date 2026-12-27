@@ -36,3 +36,13 @@ for(const file of ['discover.js','app.js','private.js']){
  for(const [,id] of code.matchAll(/(?<!\.)\bget\('([^']+)'\)/g))assert.ok(ids.includes(id),id);
 }
 console.log('Passed pay, travel, lodging, qualifications, exclusions, links and interface tests.');
+const priv=readFileSync('private.js','utf8');
+const missing=vm.runInNewContext('('+priv.slice(priv.indexOf('function missingApplications'),priv.indexOf("get('import-applications').onclick"))+')',{categoryOf:r=>r.category||'Applications'});
+const example={company:'Example Co',role:'Technician',date:'2026-01-01',status:'Applied'};
+const batch={format:'Jobbies-applications-1',records:[example,{...example,company:'example co'}]};
+assert.equal(missing([],batch).length,1);
+assert.equal(missing([{...example,status:'Interview'}],batch).length,0);
+assert.equal(missing([{...example,role:'Engineer'}],batch).length,1);
+assert.throws(()=>missing([],{...batch,records:[{...example,posting:'javascript:void(0)'}]}));
+assert.throws(()=>missing([],{format:'Jobbies-1',records:[example]}));
+console.log('Passed application import, deduplication and validation tests.');

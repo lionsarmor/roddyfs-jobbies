@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="style.css?v=20261222c">
 <script src="app.js?v=20261222c" defer></script>
 <script src="discover.js?v=20261222c" defer></script>
-<script src="private.js?v=20261222c" defer></script>
+<script src="private.js?v=20261226a" defer></script>
 </head>
 <body>
 <header class="top"><div class="shell brand"><span class="mark" aria-hidden="true">J</span><strong>Jobbies</strong><nav class="site-nav" aria-label="Main">
@@ -66,7 +66,7 @@
 <div id="job-list">
 <section class="panel" aria-label="Job records">
 <div class="toolbar"><label class="search">Search jobs<input id="search" type="search" placeholder="Company, role, location, or contact"></label><label>Status<select id="status"><option value="">All statuses</option></select></label><label>Work type<select id="type"><option value="">All work types</option></select></label><label>Travel<select id="travel"><option value="">Any travel</option><option value="100">100% travel</option><option value="required">Travel mentioned</option><option value="unknown">Unspecified</option></select></label></div>
-<div class="table-meta"><span id="shown" aria-live="polite">Loading applications…</span><button id="reset" type="button">Clear filters</button></div>
+<div class="table-meta"><span id="shown" aria-live="polite">Loading applications…</span><div class="intro-actions"><button id="import-applications" type="button">Import applications</button><input id="application-file" hidden type="file" accept=".json" aria-label="Application update file"><button id="reset" type="button">Clear filters</button></div></div>
 <div class="scroll" tabindex="0" aria-label="Scrollable applications table"><table><thead><tr><th scope="col"><button data-sort="date">Date</button></th><th scope="col"><button data-sort="company">Company / role</button></th><th scope="col"><button data-sort="status">Status</button></th><th scope="col"><button data-sort="workType">Work type</button></th><th scope="col"><button data-sort="location">Location / travel</button></th><th scope="col"><button data-sort="payMin">Pay range</button></th><th scope="col">Details</th></tr></thead><tbody id="rows"></tbody></table></div>
 </section>
 <p class="note">Dates use Wyoming time. When the submission date is unavailable, the record shows the date of the first relevant email. Suggestions show the saved or contact date. Open a record for sources and follow-up details.</p>

@@ -146,6 +146,39 @@
       return false;
     }finally{saving=false}
   }
+  function missingApplications(existing, batch){
+    if(batch?.format!=='Jobbies-applications-1'||!Array.isArray(batch.records)||!batch.records.length||batch.records.length>500)
+      throw Error('Choose a Jobbies application update file.');
+    const identity=r=>JSON.stringify([r.date,r.company.trim().toLowerCase(),(r.role||'').trim().toLowerCase()]);
+    const seen=new Set(existing.filter(r=>categoryOf(r)==='Applications').map(identity));
+    const additions=[];
+    for(const r of batch.records){
+      if(!r || !['company','role','date','status'].every(k=>typeof r[k]==='string'&&r[k].trim())
+          || !/^\d{4}-\d{2}-\d{2}$/.test(r.date) || categoryOf(r)!=='Applications'
+          || Object.values(r).some(x=>x!=null&&!['string','number'].includes(typeof x))
+          || [r.posting,r.source,r.update].some(u=>u && !/^https:\/\//i.test(u)))
+        throw Error('Invalid application record. No changes saved.');
+      const id=identity(r);
+      if(!seen.has(id)){seen.add(id);additions.push(r)}
+    }
+    return additions;
+  }
+  get('import-applications').onclick=()=>get('application-file').click();
+  get('application-file').onchange=async e=>{
+    const file=e.target.files[0];e.target.value='';
+    if(!file||!profile||saving)return;
+    try{
+      if(file.size>2000000)throw Error('Choose an application update under 2 MB.');
+      const rows=missingApplications(profile.records,JSON.parse(await file.text()));
+      if(!rows.length){notice('All applications in this file are already saved.');return}
+      if(!await change(data=>data.records.push(...rows)))return;
+      category='Applications';sort='date';order=-1;
+      filters.forEach(el=>el.value='');
+      categories.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===category)));
+      openTracker(profile.records);switchPart('history');
+      notice('Saved '+rows.length+' new application'+(rows.length===1?'':'s')+' in this browser. Existing records were preserved.');
+    }catch(err){notice(err instanceof SyntaxError?'Choose a valid application update file.':err.message)}
+  };
   function switchPart(k){
     part=k;notice('');
     document.querySelectorAll('[data-part]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.part===k)));
